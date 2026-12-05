@@ -7,7 +7,7 @@ Design tokens, React + Tailwind components and guidelines for products that spea
 
 [Docs → yds.theyolostudio.com](https://yds.theyolostudio.com) · [Changelog](./CHANGELOG.md) · [Roadmap](./ROADMAP.md) · [Contributing](./CONTRIBUTING.md)
 
-![status](https://img.shields.io/badge/status-v0.1%20·%20work%20in%20progress-b04aa8) ![license](https://img.shields.io/badge/license-MIT-050307)
+![status](https://img.shields.io/badge/status-v0.1.1%20·%20work%20in%20progress-b04aa8) ![license](https://img.shields.io/badge/license-MIT-050307)
 
 </div>
 
@@ -17,16 +17,16 @@ Design tokens, React + Tailwind components and guidelines for products that spea
 
 Most design systems treat Bangla as an afterthought: cramped line-heights that clip matra and যুক্তাক্ষর, negative letter-spacing that breaks conjuncts, fonts with no Bangla glyphs. YOLO DS starts from both languages.
 
-- **Bangla-first** — Bangla line-heights, font fallbacks and tracking rules applied automatically with `lang="bn"`.
+- **Bangla-first** — with `lang="bn"`, text is optically resized, gets Bangla line-heights and loses negative tracking, automatically.
 - **Themeable** — primitive → semantic → component tokens. Re-brand by remapping, not rewriting.
-- **Accessible** — every text pair checked for 4.5:1 contrast in light and dark; visible focus rings.
+- **Accessible** — every text pair checked for 4.5:1 contrast in light and dark on every build; visible focus rings.
 - **Practical** — extracted from 75+ real client projects at The YOLO Studio.
 
 ## What's inside
 
 | Package | What it is |
 |---|---|
-| [`@yolo-ds/tokens`](./packages/tokens) | Design tokens (W3C DTCG JSON) → CSS variables, Tailwind v4 theme, JSON |
+| [`@yolo-ds/tokens`](./packages/tokens) | Design tokens (W3C DTCG JSON) in three tiers — primitive → semantic → component — built to CSS variables, a Tailwind v4 theme and JSON |
 | [`@yolo-ds/react`](./packages/react) | React components: Button, Input, Card, Eyebrow (more coming) |
 | [`apps/docs`](./apps/docs) | The documentation site |
 
@@ -55,6 +55,16 @@ import { Button } from '@yolo-ds/react';
 
 <html data-theme="dark">           {/* or light (default) */}
 <Button variant="accent">শুরু করুন</Button>
+```
+
+Re-skinning for a client is a few component-token overrides, no component changes:
+
+```css
+.theme-clinic {
+  --yolo-button-radius: var(--yolo-radius-md);
+  --yolo-button-accent-bg: #0f766e;
+  --yolo-button-accent-bg-hover: #115e59;
+}
 ```
 
 ## Brand foundations

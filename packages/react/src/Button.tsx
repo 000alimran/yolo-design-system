@@ -3,7 +3,8 @@ import { cva, type VariantProps } from 'class-variance-authority';
 import { cn } from './cn';
 
 export const buttonVariants = cva(
-  'inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap rounded-pill font-medium ' +
+  'inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap ' +
+    'rounded-(--yolo-button-radius) [font-weight:var(--yolo-button-font-weight)] ' +
     'transition-[background-color,border-color,color,transform] duration-150 ease-standard ' +
     'focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring ' +
     'active:scale-[0.98] disabled:pointer-events-none disabled:opacity-50',
@@ -11,21 +12,22 @@ export const buttonVariants = cva(
     variants: {
       variant: {
         /** Ink on ground — the YOLO signature. One per view. */
-        primary: 'bg-primary text-on-primary hover:bg-primary-hover',
+        primary: 'bg-(--yolo-button-primary-bg) text-(color:--yolo-button-primary-fg) hover:bg-(--yolo-button-primary-bg-hover)',
         /** Brand plum, for the one action that should glow. */
-        accent: 'bg-accent text-on-accent hover:bg-accent-hover',
+        accent: 'bg-(--yolo-button-accent-bg) text-(color:--yolo-button-accent-fg) hover:bg-(--yolo-button-accent-bg-hover)',
         /** Hairline outline for secondary actions. */
-        secondary: 'border border-line-strong bg-transparent text-fg hover:bg-surface',
+        secondary:
+          'border border-(color:--yolo-button-secondary-border) bg-transparent text-(color:--yolo-button-secondary-fg) hover:bg-(--yolo-button-secondary-bg-hover)',
         /** Text-only, for tertiary actions and toolbars. */
-        ghost: 'bg-transparent text-fg hover:bg-surface',
+        ghost: 'bg-transparent text-(color:--yolo-button-secondary-fg) hover:bg-(--yolo-button-secondary-bg-hover)',
         /** Destructive actions. Always confirm. */
-        danger: 'bg-danger text-white hover:bg-danger-hover',
+        danger: 'bg-(--yolo-button-danger-bg) text-(color:--yolo-button-danger-fg) hover:bg-(--yolo-button-danger-bg-hover)',
       },
       size: {
-        sm: 'h-8 px-3.5 text-sm',
-        md: 'h-10 px-5 text-sm',
-        lg: 'h-12 px-6 text-base',
-        icon: 'size-10',
+        sm: 'h-(--yolo-button-height-sm) px-(--yolo-button-padding-x-sm) text-sm',
+        md: 'h-(--yolo-button-height-md) px-(--yolo-button-padding-x-md) text-sm',
+        lg: 'h-(--yolo-button-height-lg) px-(--yolo-button-padding-x-lg) text-base',
+        icon: 'size-(--yolo-button-height-md)',
       },
     },
     defaultVariants: { variant: 'primary', size: 'md' },

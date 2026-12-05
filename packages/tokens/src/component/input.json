@@ -1,0 +1,12 @@
+{
+  "input": {
+    "height": { "$type": "dimension", "$value": "{size.control.md}", "$description": "Same as button.height.md so inputs and buttons line up in a row." },
+    "padding-x": { "$type": "dimension", "$value": "{space.4}" },
+    "radius": { "$type": "dimension", "$value": "{radius.md}" },
+    "bg": { "$type": "color", "$value": "{color.surface}" },
+    "border": { "$type": "color", "$value": "{color.line-strong}" },
+    "border-hover": { "$type": "color", "$value": "{color.fg-muted}" },
+    "border-focus": { "$type": "color", "$value": "{color.ring}" },
+    "border-error": { "$type": "color", "$value": "{color.danger-text}" }
+  }
+}

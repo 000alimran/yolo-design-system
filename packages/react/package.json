@@ -1,6 +1,6 @@
 {
   "name": "@yolo-ds/react",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "React components for the YOLO Design System (Tailwind v4 + YOLO tokens).",
   "license": "MIT",
   "type": "module",

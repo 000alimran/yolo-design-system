@@ -1,12 +1,12 @@
 {
   "name": "@yolo-ds/tokens",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Design tokens for the YOLO Design System — colors, Bangla + English typography, spacing, radius, shadow, motion.",
   "license": "MIT",
   "type": "module",
   "repository": { "type": "git", "url": "git+https://github.com/000alimran/yolo-design-system.git", "directory": "packages/tokens" },
   "homepage": "https://yds.theyolostudio.com",
-  "files": ["dist", "src", "base.css"],
+  "files": ["dist", "src", "base.css", "build.mjs", "check-contrast.mjs"],
   "exports": {
     "./css": "./dist/css/tokens.css",
     "./tailwind.css": "./dist/css/tailwind.css",
@@ -15,7 +15,8 @@
     "./semantic.json": "./dist/json/semantic.json"
   },
   "scripts": {
-    "build": "node build.mjs"
+    "build": "node build.mjs && node check-contrast.mjs",
+    "check": "node check-contrast.mjs"
   },
   "devDependencies": {
     "style-dictionary": "^5.8.0"

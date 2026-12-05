@@ -1,0 +1,23 @@
+{
+  "button": {
+    "$description": "Component tokens. Override these (e.g. in a client theme) to restyle buttons without touching component code.",
+    "height": {
+      "$type": "dimension",
+      "sm": { "$value": "{size.control.sm}" },
+      "md": { "$value": "{size.control.md}" },
+      "lg": { "$value": "{size.control.lg}" }
+    },
+    "padding-x": {
+      "$type": "dimension",
+      "sm": { "$value": "{space.4}" },
+      "md": { "$value": "{space.5}" },
+      "lg": { "$value": "{space.6}" }
+    },
+    "radius": { "$type": "dimension", "$value": "{radius.pill}", "$description": "Pill is the YOLO default. A client theme may set radius.md." },
+    "font-weight": { "$type": "fontWeight", "$value": "{font.weight.medium}" },
+    "primary":   { "$type": "color", "bg": { "$value": "{color.primary}" }, "bg-hover": { "$value": "{color.primary-hover}" }, "fg": { "$value": "{color.on-primary}" } },
+    "accent":    { "$type": "color", "bg": { "$value": "{color.accent}" },  "bg-hover": { "$value": "{color.accent-hover}" },  "fg": { "$value": "{color.on-accent}" } },
+    "secondary": { "$type": "color", "border": { "$value": "{color.line-strong}" }, "bg-hover": { "$value": "{color.surface}" }, "fg": { "$value": "{color.fg}" } },
+    "danger":    { "$type": "color", "bg": { "$value": "{color.danger}" },  "bg-hover": { "$value": "{color.danger-hover}" },  "fg": { "$value": "{color.white}" } }
+  }
+}

@@ -89,5 +89,68 @@
       "$value": "{color.blue.400}",
       "$description": "Info messages on canvas."
     }
+  },
+  "elevation": {
+    "$type": "shadow",
+    "1": {
+      "$value": [
+        {
+          "color": "#ffffff14",
+          "offsetX": "0px",
+          "offsetY": "1px",
+          "blur": "0px",
+          "spread": "0px",
+          "inset": true
+        },
+        {
+          "color": "#00000066",
+          "offsetX": "0px",
+          "offsetY": "1px",
+          "blur": "2px",
+          "spread": "0px"
+        }
+      ],
+      "$description": "Dark: top highlight + tight shadow. Pair with surface."
+    },
+    "2": {
+      "$value": [
+        {
+          "color": "#ffffff14",
+          "offsetX": "0px",
+          "offsetY": "1px",
+          "blur": "0px",
+          "spread": "0px",
+          "inset": true
+        },
+        {
+          "color": "#00000080",
+          "offsetX": "0px",
+          "offsetY": "12px",
+          "blur": "32px",
+          "spread": "-8px"
+        }
+      ],
+      "$description": "Dark: highlight + deeper shadow. Pair with surface-raised."
+    },
+    "3": {
+      "$value": [
+        {
+          "color": "#ffffff14",
+          "offsetX": "0px",
+          "offsetY": "1px",
+          "blur": "0px",
+          "spread": "0px",
+          "inset": true
+        },
+        {
+          "color": "#000000a6",
+          "offsetX": "0px",
+          "offsetY": "28px",
+          "blur": "64px",
+          "spread": "-12px"
+        }
+      ],
+      "$description": "Dark: modals. Pair with surface-raised."
+    }
   }
 }

@@ -34,11 +34,12 @@ export const Input = forwardRef<HTMLInputElement, InputProps>(function Input(
         aria-invalid={error ? true : undefined}
         aria-describedby={[errorId, hintId].filter(Boolean).join(' ') || undefined}
         className={cn(
-          'h-11 w-full rounded-md border border-line-strong bg-surface px-3.5 text-base text-fg',
-          'placeholder:text-fg-muted transition-[border-color,box-shadow] duration-150 ease-standard',
-          'hover:border-fg-muted focus-visible:border-ring focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-ring',
+          'h-(--yolo-input-height) w-full rounded-(--yolo-input-radius) border border-(color:--yolo-input-border)',
+          'bg-(--yolo-input-bg) px-(--yolo-input-padding-x) text-base text-fg placeholder:text-fg-muted',
+          'transition-[border-color,box-shadow] duration-150 ease-standard hover:border-(color:--yolo-input-border-hover)',
+          'focus-visible:border-(color:--yolo-input-border-focus) focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-(color:--yolo-input-border-focus)',
           'disabled:cursor-not-allowed disabled:opacity-50',
-          error && 'border-danger-text focus-visible:outline-danger-text',
+          error && 'border-(color:--yolo-input-border-error) focus-visible:outline-(color:--yolo-input-border-error)',
           className,
         )}
         {...props}

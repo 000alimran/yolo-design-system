@@ -12,8 +12,9 @@ export const Card = forwardRef<HTMLDivElement, DivProps & { interactive?: boolea
     <div
       ref={ref}
       className={cn(
-        'flex flex-col rounded-xl border border-line bg-surface text-fg',
-        interactive && 'transition-[border-color,transform] duration-200 ease-out hover:-translate-y-0.5 hover:border-line-strong',
+        'flex flex-col rounded-(--yolo-card-radius) border border-(color:--yolo-card-border) bg-(--yolo-card-bg) text-fg shadow-(--yolo-card-shadow)',
+        interactive &&
+          'transition-[border-color,box-shadow,transform] duration-200 ease-out hover:-translate-y-0.5 hover:border-(color:--yolo-card-border-hover) hover:shadow-(--yolo-card-shadow-hover)',
         className,
       )}
       {...props}
@@ -22,7 +23,7 @@ export const Card = forwardRef<HTMLDivElement, DivProps & { interactive?: boolea
 });
 
 export const CardHeader = forwardRef<HTMLDivElement, DivProps>(function CardHeader({ className, ...props }, ref) {
-  return <div ref={ref} className={cn('flex flex-col gap-1.5 p-6 pb-0', className)} {...props} />;
+  return <div ref={ref} className={cn('flex flex-col gap-1.5 p-(--yolo-card-padding) pb-0', className)} {...props} />;
 });
 
 export const CardTitle = forwardRef<HTMLHeadingElement, HTMLAttributes<HTMLHeadingElement>>(function CardTitle(
@@ -39,9 +40,9 @@ export const CardDescription = forwardRef<HTMLParagraphElement, HTMLAttributes<H
 );
 
 export const CardContent = forwardRef<HTMLDivElement, DivProps>(function CardContent({ className, ...props }, ref) {
-  return <div ref={ref} className={cn('p-6', className)} {...props} />;
+  return <div ref={ref} className={cn('p-(--yolo-card-padding)', className)} {...props} />;
 });
 
 export const CardFooter = forwardRef<HTMLDivElement, DivProps>(function CardFooter({ className, ...props }, ref) {
-  return <div ref={ref} className={cn('flex items-center gap-3 border-t border-line px-6 py-4', className)} {...props} />;
+  return <div ref={ref} className={cn('flex items-center gap-3 border-t border-(color:--yolo-card-border) px-(--yolo-card-padding) py-4', className)} {...props} />;
 });

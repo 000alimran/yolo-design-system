@@ -1,0 +1,16 @@
+{
+  "card": {
+    "radius": { "$type": "dimension", "$value": "{radius.xl}" },
+    "padding": { "$type": "dimension", "$value": "{space.6}" },
+    "bg": { "$type": "color", "$value": "{color.surface}" },
+    "border": { "$type": "color", "$value": "{color.line}" },
+    "border-hover": { "$type": "color", "$value": "{color.line-strong}" },
+    "shadow": { "$type": "shadow", "$value": "{elevation.1}" },
+    "shadow-hover": { "$type": "shadow", "$value": "{elevation.2}" }
+  },
+  "eyebrow": {
+    "dot": { "$type": "color", "$value": "{color.plum.400}", "$description": "The orchid dot. Nothing else uses this color." },
+    "border": { "$type": "color", "$value": "{color.line}" },
+    "fg": { "$type": "color", "$value": "{color.fg-muted}" }
+  }
+}

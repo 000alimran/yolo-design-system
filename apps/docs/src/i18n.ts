@@ -1,7 +1,8 @@
 export type Lang = 'en' | 'bn';
 
 export const t = {
-  nav: { foundations: { en: 'Foundations', bn: 'ফাউন্ডেশন' }, components: { en: 'Components', bn: 'কম্পোনেন্ট' }, changelog: { en: 'Changelog', bn: 'চেঞ্জলগ' } },
+  nav: { foundations: { en: 'Foundations', bn: 'ফাউন্ডেশন' }, components: { en: 'Components', bn: 'কম্পোনেন্ট' }, theming: { en: 'Theming', bn: 'থিমিং' }, changelog: { en: 'Changelog', bn: 'চেঞ্জলগ' } },
+  install: { en: 'Not on npm yet — use it from source for now:', bn: 'এখনো npm-এ নেই — আপাতত সোর্স থেকে ব্যবহার করুন:' },
   eyebrow: { en: 'Open source · Work in progress', bn: 'ওপেন সোর্স · কাজ চলছে' },
   heroA: { en: 'Design once. Ship in', bn: 'একবার ডিজাইন, ডেলিভারি' },
   heroAccent: { en: 'both', bn: 'দুই' },
@@ -26,6 +27,21 @@ export const t = {
     bn: 'ইংরেজিতে Geist, বাংলায় Noto Sans Bengali, অ্যাকসেন্টে Instrument Serif italic। lang="bn" দিলেই বাংলা টেক্সট নিজে থেকে line-height ১.৭৫ আর শূন্য ট্র্যাকিং পায়।',
   },
   layout: { en: 'Space, radius & elevation', bn: 'স্পেস, রেডিয়াস ও শ্যাডো' },
+  layoutNote: {
+    en: 'A 4px spacing grid, pill as the default shape, and elevation that works in both themes — shadows in light, a top highlight plus deeper shadow in dark.',
+    bn: '৪px-এর স্পেসিং গ্রিড, ডিফল্ট আকার pill, আর এমন elevation যা দুই থিমেই কাজ করে — লাইটে শ্যাডো, ডার্কে উপরে হালকা হাইলাইট আর গভীর শ্যাডো।',
+  },
+  componentsNote: {
+    en: 'Every component reads its own component tokens (--yolo-button-*, --yolo-input-*, --yolo-card-*), which point to semantic tokens. Buttons and inputs share one control height, so they line up in a row.',
+    bn: 'প্রতিটা কম্পোনেন্ট নিজের component টোকেন (--yolo-button-*, --yolo-input-*, --yolo-card-*) পড়ে, যেগুলো semantic টোকেনের দিকে নির্দেশ করে। বাটন আর ইনপুটের উচ্চতা এক, তাই এক লাইনে বসালে মিলে যায়।',
+  },
+  theming: { en: 'Theming a client brand', bn: 'ক্লায়েন্টের ব্র্যান্ডে থিম' },
+  themingNote: {
+    en: 'Three token tiers: primitive → semantic → component. To re-skin for a client, override a few component tokens on a wrapper. No component code changes.',
+    bn: 'তিন স্তরের টোকেন: primitive → semantic → component। ক্লায়েন্টের ব্র্যান্ডে বসাতে একটা wrapper-এ কয়েকটা component টোকেন বদলে দিন। কম্পোনেন্টের কোডে হাত দিতে হয় না।',
+  },
+  yoloTheme: { en: 'YOLO default', bn: 'YOLO ডিফল্ট' },
+  clientTheme: { en: 'Example client theme', bn: 'উদাহরণ: ক্লায়েন্ট থিম' },
   components: { en: 'Components', bn: 'কম্পোনেন্ট' },
   changelog: { en: 'Changelog', bn: 'চেঞ্জলগ' },
   footer: { en: 'MIT licensed. Built in Dhaka by The YOLO Studio.', bn: 'MIT লাইসেন্স। ঢাকা থেকে বানিয়েছে The YOLO Studio।' },

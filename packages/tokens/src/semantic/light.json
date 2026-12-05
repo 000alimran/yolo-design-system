@@ -89,5 +89,20 @@
       "$value": "{color.blue.700}",
       "$description": "Info messages on canvas."
     }
+  },
+  "elevation": {
+    "$type": "shadow",
+    "1": {
+      "$value": "{shadow.sm}",
+      "$description": "Resting cards."
+    },
+    "2": {
+      "$value": "{shadow.md}",
+      "$description": "Hover, dropdowns."
+    },
+    "3": {
+      "$value": "{shadow.lg}",
+      "$description": "Modals, popovers."
+    }
   }
 }
