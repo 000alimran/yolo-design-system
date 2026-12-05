@@ -1,0 +1,12 @@
+{
+  "toast": {
+    "bg": { "$type": "color", "$value": "{color.surface-raised}" },
+    "border": { "$type": "color", "$value": "{color.line}" },
+    "radius": { "$type": "dimension", "$value": "{radius.lg}" },
+    "shadow": { "$type": "shadow", "$value": "{elevation.3}" },
+    "width": { "$type": "dimension", "$value": "24rem" },
+    "dot-default": { "$type": "color", "$value": "{color.plum.400}" },
+    "dot-success": { "$type": "color", "$value": "{color.success-text}" },
+    "dot-danger": { "$type": "color", "$value": "{color.danger-text}" }
+  }
+}

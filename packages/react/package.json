@@ -1,16 +1,33 @@
 {
   "name": "@yolo-ds/react",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "React components for the YOLO Design System (Tailwind v4 + YOLO tokens).",
   "license": "MIT",
   "type": "module",
-  "repository": { "type": "git", "url": "git+https://github.com/000alimran/yolo-design-system.git", "directory": "packages/react" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/000alimran/yolo-design-system.git",
+    "directory": "packages/react"
+  },
   "homepage": "https://yds.theyolostudio.com",
-  "exports": { ".": "./src/index.ts" },
-  "files": ["src"],
-  "scripts": { "typecheck": "tsc --noEmit" },
-  "peerDependencies": { "react": ">=18", "react-dom": ">=18" },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
   "dependencies": {
+    "@radix-ui/react-checkbox": "1.4.1",
+    "@radix-ui/react-dialog": "1.3.1",
+    "@radix-ui/react-select": "2.4.1",
+    "@radix-ui/react-toast": "1.3.1",
     "@yolo-ds/tokens": "workspace:*",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",

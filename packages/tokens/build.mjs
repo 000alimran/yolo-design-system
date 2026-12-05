@@ -113,9 +113,22 @@ for (const k of ['normal', 'bangla-heading', 'bangla']) {
 for (const k of ['standard', 'out']) lines.push(`  --ease-${k}: ${v(`${PREFIX}-easing-${k}`)};`);
 for (const k of ['1', '2', '3']) lines.push(`  --shadow-elevation-${k}: ${v(`${PREFIX}-elevation-${k}`)};`);
 
+// Motion: keyframes for overlays, popovers and toasts. Durations and easings come from the motion tokens.
+lines.push(`  --animate-yolo-fade-in: yolo-fade-in ${v(`${PREFIX}-duration-base`)} ${v(`${PREFIX}-easing-out`)};`);
+lines.push(`  --animate-yolo-fade-out: yolo-fade-out ${v(`${PREFIX}-duration-fast`)} ${v(`${PREFIX}-easing-standard`)};`);
+lines.push(`  --animate-yolo-pop-in: yolo-pop-in ${v(`${PREFIX}-duration-base`)} ${v(`${PREFIX}-easing-out`)};`);
+lines.push(`  --animate-yolo-pop-out: yolo-pop-out ${v(`${PREFIX}-duration-fast`)} ${v(`${PREFIX}-easing-standard`)};`);
+lines.push(`  --animate-yolo-slide-in: yolo-slide-in ${v(`${PREFIX}-duration-slow`)} ${v(`${PREFIX}-easing-out`)};`);
+const keyframes = `
+  @keyframes yolo-fade-in { from { opacity: 0; } }
+  @keyframes yolo-fade-out { to { opacity: 0; } }
+  @keyframes yolo-pop-in { from { opacity: 0; transform: translateY(4px) scale(0.97); } }
+  @keyframes yolo-pop-out { to { opacity: 0; transform: scale(0.97); } }
+  @keyframes yolo-slide-in { from { opacity: 0; transform: translateY(12px); } }`;
+
 writeFileSync(
   out('css/tailwind.css'),
-  `/* YOLO Design System — Tailwind v4 theme. Generated. Import after tailwindcss and tokens.css. */\n@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));\n\n@theme inline {\n${lines.join('\n')}\n}\n`,
+  `/* YOLO Design System — Tailwind v4 theme. Generated. Import after tailwindcss and tokens.css. */\n@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));\n\n@theme inline {\n${lines.join('\n')}\n${keyframes}\n}\n`,
 );
 
 console.log(`✓ tokens built: ${Object.keys(prim).length} primitives, ${Object.keys(semantic).length} semantic (light + dark)`);

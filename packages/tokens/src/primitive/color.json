@@ -2,80 +2,219 @@
   "color": {
     "$type": "color",
     "$description": "Primitive palette. Raw values only — components never use these directly; they use semantic tokens.",
-    "white": { "$value": "#ffffff" },
-    "black": { "$value": "#050307", "$description": "YOLO ink-black ground (theyolostudio.com, YOLO Social dark)." },
+    "white": {
+      "$value": "#ffffff"
+    },
+    "black": {
+      "$value": "#050307",
+      "$description": "YOLO ink-black ground (theyolostudio.com, YOLO Social dark)."
+    },
     "neutral": {
-      "50":  { "$value": "#f7f6f8" },
-      "100": { "$value": "#eeedf0" },
-      "200": { "$value": "#dedce2" },
-      "300": { "$value": "#c4c1ca" },
-      "400": { "$value": "#a1a1aa", "$description": "YOLO Social muted text on dark." },
-      "500": { "$value": "#7c7984" },
-      "600": { "$value": "#5d5864", "$description": "YOLO Social muted text on light." },
-      "700": { "$value": "#3f3b45" },
-      "800": { "$value": "#26232b" },
-      "900": { "$value": "#141118" },
-      "950": { "$value": "#0b0a0d", "$description": "YOLO Social ink on light." }
+      "50": {
+        "$value": "#f7f6f8"
+      },
+      "100": {
+        "$value": "#eeedf0"
+      },
+      "200": {
+        "$value": "#dedce2"
+      },
+      "300": {
+        "$value": "#c4c1ca"
+      },
+      "400": {
+        "$value": "#a1a1aa",
+        "$description": "YOLO Social muted text on dark."
+      },
+      "500": {
+        "$value": "#7c7984"
+      },
+      "600": {
+        "$value": "#5d5864",
+        "$description": "YOLO Social muted text on light."
+      },
+      "700": {
+        "$value": "#3f3b45"
+      },
+      "800": {
+        "$value": "#26232b"
+      },
+      "900": {
+        "$value": "#141118"
+      },
+      "950": {
+        "$value": "#0b0a0d",
+        "$description": "YOLO Social ink on light."
+      }
     },
     "plum": {
-      "50":  { "$value": "#fcf4fb" },
-      "100": { "$value": "#f7e4f4" },
-      "200": { "$value": "#efc8ea" },
-      "300": { "$value": "#e3b5de", "$description": "Orchid — soft glow." },
-      "400": { "$value": "#e08ad8", "$description": "Orchid dot." },
-      "500": { "$value": "#c463bb" },
-      "600": { "$value": "#b04aa8", "$description": "Brand plum — the YOLO accent." },
-      "700": { "$value": "#8f3989" },
-      "800": { "$value": "#6c2b68" },
-      "900": { "$value": "#502150", "$description": "Deep plum — the original YOLO mark." },
-      "950": { "$value": "#1c0b1c", "$description": "Plum ground." }
+      "50": {
+        "$value": "#fcf4fb"
+      },
+      "100": {
+        "$value": "#f7e4f4"
+      },
+      "200": {
+        "$value": "#efc8ea"
+      },
+      "300": {
+        "$value": "#e3b5de",
+        "$description": "Orchid — soft glow."
+      },
+      "400": {
+        "$value": "#e08ad8",
+        "$description": "Orchid dot."
+      },
+      "500": {
+        "$value": "#c463bb"
+      },
+      "600": {
+        "$value": "#b04aa8",
+        "$description": "Brand plum — the YOLO accent."
+      },
+      "700": {
+        "$value": "#8f3989"
+      },
+      "800": {
+        "$value": "#6c2b68"
+      },
+      "900": {
+        "$value": "#502150",
+        "$description": "Deep plum — the original YOLO mark."
+      },
+      "950": {
+        "$value": "#1c0b1c",
+        "$description": "Plum ground."
+      }
     },
     "violet": {
-      "100": { "$value": "#ece7ff" },
-      "200": { "$value": "#d9d0ff" },
-      "300": { "$value": "#c9b8ff", "$description": "Lavender glow." },
-      "400": { "$value": "#a28bff" },
-      "500": { "$value": "#7b5cff", "$description": "Secondary aurora glow." },
-      "600": { "$value": "#6440f0" },
-      "700": { "$value": "#5030c4" },
-      "800": { "$value": "#3d2596" },
-      "900": { "$value": "#2a1a66" }
+      "100": {
+        "$value": "#ece7ff"
+      },
+      "200": {
+        "$value": "#d9d0ff"
+      },
+      "300": {
+        "$value": "#c9b8ff",
+        "$description": "Lavender glow."
+      },
+      "400": {
+        "$value": "#a28bff"
+      },
+      "500": {
+        "$value": "#7b5cff",
+        "$description": "Secondary aurora glow."
+      },
+      "600": {
+        "$value": "#6440f0"
+      },
+      "700": {
+        "$value": "#5030c4"
+      },
+      "800": {
+        "$value": "#3d2596"
+      },
+      "900": {
+        "$value": "#2a1a66"
+      }
     },
     "green": {
-      "100": { "$value": "#dcfce7" },
-      "400": { "$value": "#4ade80" },
-      "600": { "$value": "#16a34a" },
-      "700": { "$value": "#15803d" },
-      "950": { "$value": "#052e16" }
+      "100": {
+        "$value": "#dcfce7"
+      },
+      "400": {
+        "$value": "#4ade80"
+      },
+      "600": {
+        "$value": "#16a34a"
+      },
+      "700": {
+        "$value": "#15803d"
+      },
+      "950": {
+        "$value": "#052e16"
+      }
     },
     "amber": {
-      "100": { "$value": "#fef3c7" },
-      "400": { "$value": "#fbbf24" },
-      "600": { "$value": "#d97706" },
-      "700": { "$value": "#b45309" },
-      "950": { "$value": "#451a03" }
+      "100": {
+        "$value": "#fef3c7"
+      },
+      "400": {
+        "$value": "#fbbf24"
+      },
+      "600": {
+        "$value": "#d97706"
+      },
+      "700": {
+        "$value": "#b45309"
+      },
+      "950": {
+        "$value": "#451a03"
+      }
     },
     "red": {
-      "100": { "$value": "#fee2e2" },
-      "400": { "$value": "#f87171" },
-      "600": { "$value": "#dc2626" },
-      "700": { "$value": "#b91c1c" },
-      "950": { "$value": "#450a0a" }
+      "100": {
+        "$value": "#fee2e2"
+      },
+      "400": {
+        "$value": "#f87171"
+      },
+      "600": {
+        "$value": "#dc2626"
+      },
+      "700": {
+        "$value": "#b91c1c"
+      },
+      "950": {
+        "$value": "#450a0a"
+      }
     },
     "blue": {
-      "100": { "$value": "#dbeafe" },
-      "400": { "$value": "#60a5fa" },
-      "500": { "$value": "#3b82f6" },
-      "700": { "$value": "#1d4ed8" },
-      "950": { "$value": "#172554" }
+      "100": {
+        "$value": "#dbeafe"
+      },
+      "400": {
+        "$value": "#60a5fa"
+      },
+      "500": {
+        "$value": "#3b82f6"
+      },
+      "700": {
+        "$value": "#1d4ed8"
+      },
+      "950": {
+        "$value": "#172554"
+      }
     },
     "alpha": {
-      "white-8":  { "$value": "#ffffff14" },
-      "white-16": { "$value": "#ffffff29", "$description": "YOLO hairline on dark." },
-      "white-28": { "$value": "#ffffff47" },
-      "ink-6":    { "$value": "#0c08100f" },
-      "ink-12":   { "$value": "#0c08101f", "$description": "YOLO hairline on light." },
-      "ink-24":   { "$value": "#0c08103d" }
+      "white-8": {
+        "$value": "#ffffff14"
+      },
+      "white-16": {
+        "$value": "#ffffff29",
+        "$description": "YOLO hairline on dark."
+      },
+      "white-28": {
+        "$value": "#ffffff47"
+      },
+      "ink-6": {
+        "$value": "#0c08100f"
+      },
+      "ink-12": {
+        "$value": "#0c08101f",
+        "$description": "YOLO hairline on light."
+      },
+      "ink-24": {
+        "$value": "#0c08103d"
+      },
+      "ink-40": {
+        "$value": "#05030766",
+        "$description": "Modal overlay on light."
+      },
+      "black-70": {
+        "$value": "#000000b3",
+        "$description": "Modal overlay on dark."
+      }
     }
   }
 }

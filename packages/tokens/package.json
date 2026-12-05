@@ -1,6 +1,6 @@
 {
   "name": "@yolo-ds/tokens",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "Design tokens for the YOLO Design System — colors, Bangla + English typography, spacing, radius, shadow, motion.",
   "license": "MIT",
   "type": "module",

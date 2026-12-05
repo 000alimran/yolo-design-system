@@ -58,7 +58,7 @@
       "$description": "Links and highlighted words on canvas."
     },
     "accent-soft": {
-      "$value": "{color.plum.950}",
+      "$value": "{color.plum.900}",
       "$description": "Tinted backgrounds: selected rows, soft badges."
     },
     "ring": {
@@ -88,6 +88,10 @@
     "info-text": {
       "$value": "{color.blue.400}",
       "$description": "Info messages on canvas."
+    },
+    "overlay": {
+      "$value": "{color.alpha.black-70}",
+      "$description": "Scrim behind modals and drawers."
     }
   },
   "elevation": {

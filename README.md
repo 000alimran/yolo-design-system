@@ -7,7 +7,7 @@ Design tokens, React + Tailwind components and guidelines for products that spea
 
 [Docs → yds.theyolostudio.com](https://yds.theyolostudio.com) · [Changelog](./CHANGELOG.md) · [Roadmap](./ROADMAP.md) · [Contributing](./CONTRIBUTING.md)
 
-![status](https://img.shields.io/badge/status-v0.1.1%20·%20work%20in%20progress-b04aa8) ![license](https://img.shields.io/badge/license-MIT-050307)
+![status](https://img.shields.io/badge/status-v0.2%20·%20work%20in%20progress-b04aa8) ![license](https://img.shields.io/badge/license-MIT-050307)
 
 </div>
 
@@ -27,10 +27,10 @@ Most design systems treat Bangla as an afterthought: cramped line-heights that c
 | Package | What it is |
 |---|---|
 | [`@yolo-ds/tokens`](./packages/tokens) | Design tokens (W3C DTCG JSON) in three tiers — primitive → semantic → component — built to CSS variables, a Tailwind v4 theme and JSON |
-| [`@yolo-ds/react`](./packages/react) | React components: Button, Input, Card, Eyebrow (more coming) |
+| [`@yolo-ds/react`](./packages/react) | React components: Button, Input, Select, Checkbox, Card, Eyebrow, Modal, Toast (more coming) |
 | [`apps/docs`](./apps/docs) | The documentation site |
 
-> ⚠️ v0.1 is a foundation release. Packages are **not on npm yet** and APIs may change before 1.0.
+> ⚠️ v0.2 is an early release. Packages are **not on npm yet** and APIs may change before 1.0.
 
 ## Quick start (from source)
 

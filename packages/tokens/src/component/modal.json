@@ -1,0 +1,16 @@
+{
+  "modal": {
+    "overlay": { "$type": "color", "$value": "{color.overlay}" },
+    "bg": { "$type": "color", "$value": "{color.surface-raised}" },
+    "border": { "$type": "color", "$value": "{color.line}" },
+    "radius": { "$type": "dimension", "$value": "{radius.xl}" },
+    "shadow": { "$type": "shadow", "$value": "{elevation.3}" },
+    "padding": { "$type": "dimension", "$value": "{space.6}" },
+    "width": {
+      "$type": "dimension",
+      "sm": { "$value": "24rem" },
+      "md": { "$value": "32rem" },
+      "lg": { "$value": "44rem" }
+    }
+  }
+}

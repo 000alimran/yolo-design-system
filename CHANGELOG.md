@@ -2,6 +2,23 @@
 
 All notable changes to the YOLO Design System are recorded here. Versions follow [Semantic Versioning](https://semver.org): breaking changes bump the major version (from 1.0 on; before 1.0, the minor).
 
+## 0.2.0 — 2026-12-06
+
+Four interactive components, built on Radix primitives (pinned versions) for keyboard and screen-reader support. Not yet published to npm.
+
+### Added
+- **Select** — label, hint, error, placeholder; type-ahead and full keyboard support; looks identical to Input. Also `SelectGroup`, `SelectLabel`, `SelectSeparator`.
+- **Checkbox** — label, hint, error; `checked="indeterminate"`; clicking the label toggles it.
+- **Modal** — `Modal`, `ModalTrigger`, `ModalContent` (required `title`, optional `description`, sizes sm/md/lg), `ModalFooter`, `ModalClose`. Focus is trapped and returned; Esc and the overlay close it; buttons stack on phones.
+- **Toast** — mount `<Toaster />` once, call `toast({ title, description, variant, action })` from anywhere. Variants default/success/danger, one optional action, max three on screen, swipe to dismiss.
+- Component tokens for all four (`--yolo-select-*`, `--yolo-checkbox-*`, `--yolo-modal-*`, `--yolo-toast-*`) and a semantic `overlay` color.
+- Motion: `animate-yolo-fade-in/out`, `animate-yolo-pop-in/out`, `animate-yolo-slide-in`, driven by the duration and easing tokens.
+- Bangla in portals: Select menus pick up `lang` from their trigger; Modal and Toaster take a `lang` prop, so Bangla sizing works under `<body>` too.
+- Contrast check now covers 25 pairs, including highlighted menu items and text inside modals.
+
+### Changed
+- Dark `accent-soft` is now plum-900 (was plum-950, darker than the menu surface it sits on).
+
 ## 0.1.1 — 2026-12-06
 
 A foundations fix-up after the first review. Not yet published to npm.

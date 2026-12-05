@@ -1,5 +1,25 @@
 import { useEffect, useState, type CSSProperties, type ReactNode } from 'react';
-import { Button, Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle, Eyebrow, Input } from '@yolo-ds/react';
+import {
+  Button,
+  Card,
+  CardContent,
+  CardDescription,
+  CardFooter,
+  CardHeader,
+  CardTitle,
+  Checkbox,
+  Eyebrow,
+  Input,
+  Modal,
+  ModalClose,
+  ModalContent,
+  ModalFooter,
+  ModalTrigger,
+  Select,
+  SelectItem,
+  Toaster,
+  toast,
+} from '@yolo-ds/react';
 import primitives from '@yolo-ds/tokens/primitives.json';
 import semanticSource from '../../../packages/tokens/src/semantic/light.json';
 import tokensPkg from '../../../packages/tokens/package.json';
@@ -369,6 +389,212 @@ export function App() {
                 />
               </div>
             </div>
+
+            <div>
+              <h3 className="mb-4 text-xl font-medium">Select</h3>
+              <div className="grid max-w-3xl gap-6 md:grid-cols-2">
+                <Select label="Service" placeholder="Choose a service" hint="We reply within one working day.">
+                  <SelectItem value="brand">Branding</SelectItem>
+                  <SelectItem value="web">Website</SelectItem>
+                  <SelectItem value="ads">Meta ads</SelectItem>
+                  <SelectItem value="shopify">Shopify store</SelectItem>
+                </Select>
+                <div lang="bn">
+                  <Select label="জেলা" placeholder="জেলা বেছে নিন">
+                    <SelectItem value="dhaka">ঢাকা</SelectItem>
+                    <SelectItem value="chattogram">চট্টগ্রাম</SelectItem>
+                    <SelectItem value="khulna">খুলনা</SelectItem>
+                    <SelectItem value="satkhira">সাতক্ষীরা</SelectItem>
+                  </Select>
+                </div>
+                <Select label="Budget" placeholder="Pick a range" error="Please choose a budget.">
+                  <SelectItem value="s">Small</SelectItem>
+                  <SelectItem value="m">Medium</SelectItem>
+                  <SelectItem value="l">Large</SelectItem>
+                </Select>
+                <Select label="Disabled" placeholder="Not available" disabled>
+                  <SelectItem value="x">—</SelectItem>
+                </Select>
+              </div>
+              <CodeBlock
+                className="mt-6"
+                code={`import { Select, SelectItem } from '@yolo-ds/react';
+
+<Select label="Service" placeholder="Choose a service" value={service} onValueChange={setService}>
+  <SelectItem value="brand">Branding</SelectItem>
+  <SelectItem value="web">Website</SelectItem>
+</Select>
+
+{/* The menu renders under <body> but picks up lang="bn" from the trigger automatically */}
+<div lang="bn">
+  <Select label="জেলা" placeholder="জেলা বেছে নিন">…</Select>
+</div>`}
+              />
+              <div className="mt-4">
+                <PropsTable
+                  rows={[
+                    ['label · hint · error', 'ReactNode', '', 'Same as Input. The label is linked to the trigger.'],
+                    ['placeholder', 'ReactNode', '', 'Shown until a value is picked.'],
+                    ['value · onValueChange', 'string · (v) => void', '', 'Controlled use. Or defaultValue for uncontrolled.'],
+                    ['name · required · disabled', '', '', 'Native form behaviour: works inside a <form>.'],
+                    ['SelectGroup · SelectLabel · SelectSeparator', '', '', 'Group long option lists.'],
+                  ]}
+                />
+              </div>
+            </div>
+
+            <div>
+              <h3 className="mb-4 text-xl font-medium">Checkbox</h3>
+              <div className="grid max-w-3xl gap-5 md:grid-cols-2">
+                <Checkbox label="Send me the monthly design notes" defaultChecked />
+                <Checkbox label="Select all" checked="indeterminate" hint="Some items are selected." />
+                <div lang="bn">
+                  <Checkbox label="আমি শর্তাবলী পড়েছি ও মেনে নিচ্ছি" />
+                </div>
+                <Checkbox label="I accept the terms" error="You need to accept the terms to continue." />
+                <Checkbox label="Disabled option" disabled />
+              </div>
+              <CodeBlock
+                className="mt-6"
+                code={`import { Checkbox } from '@yolo-ds/react';
+
+<Checkbox label="Send me the monthly design notes" checked={on} onCheckedChange={setOn} />
+<Checkbox label="Select all" checked="indeterminate" />
+<Checkbox label="I accept the terms" error="You need to accept the terms." />`}
+              />
+              <div className="mt-4">
+                <PropsTable
+                  rows={[
+                    ['label · hint · error', 'ReactNode', '', 'Clicking the label toggles the box.'],
+                    ['checked', "boolean | 'indeterminate'", '', 'Controlled state. Or defaultChecked.'],
+                    ['onCheckedChange', "(checked: boolean | 'indeterminate') => void", '', 'Called on toggle.'],
+                    ['name · value · required · disabled', '', '', 'Native form behaviour.'],
+                  ]}
+                />
+              </div>
+            </div>
+
+            <div>
+              <h3 className="mb-4 text-xl font-medium">Modal</h3>
+              <div className="flex flex-wrap gap-3">
+                <Modal>
+                  <ModalTrigger asChild>
+                    <Button variant="accent">Book a call</Button>
+                  </ModalTrigger>
+                  <ModalContent title="Book a discovery call" description="30 minutes, free. We'll reply with a time that works.">
+                    <div className="flex flex-col gap-4">
+                      <Input label="Your name" placeholder="Full name" />
+                      <Input label="Email" type="email" placeholder="you@company.com" />
+                    </div>
+                    <ModalFooter>
+                      <ModalClose asChild>
+                        <Button variant="secondary">Cancel</Button>
+                      </ModalClose>
+                      <ModalClose asChild>
+                        <Button variant="accent" onClick={() => toast({ title: 'Request sent', description: "We'll email you within a day.", variant: 'success' })}>
+                          Send request
+                        </Button>
+                      </ModalClose>
+                    </ModalFooter>
+                  </ModalContent>
+                </Modal>
+                <Modal>
+                  <ModalTrigger asChild>
+                    <Button lang="bn" variant="secondary">বাংলায় মোডাল</Button>
+                  </ModalTrigger>
+                  <ModalContent lang="bn" size="sm" closeLabel="বন্ধ করুন" title="প্রজেক্ট মুছে ফেলবেন?" description="এটা আর ফেরত আনা যাবে না।">
+                    <ModalFooter>
+                      <ModalClose asChild>
+                        <Button variant="secondary">বাতিল</Button>
+                      </ModalClose>
+                      <ModalClose asChild>
+                        <Button variant="danger">মুছে ফেলুন</Button>
+                      </ModalClose>
+                    </ModalFooter>
+                  </ModalContent>
+                </Modal>
+              </div>
+              <CodeBlock
+                className="mt-6"
+                code={`import { Modal, ModalTrigger, ModalContent, ModalFooter, ModalClose, Button } from '@yolo-ds/react';
+
+<Modal>
+  <ModalTrigger asChild><Button variant="accent">Book a call</Button></ModalTrigger>
+  <ModalContent title="Book a discovery call" description="30 minutes, free.">
+    …form…
+    <ModalFooter>
+      <ModalClose asChild><Button variant="secondary">Cancel</Button></ModalClose>
+      <Button variant="accent" onClick={submit}>Send request</Button>
+    </ModalFooter>
+  </ModalContent>
+</Modal>`}
+              />
+              <div className="mt-4">
+                <PropsTable
+                  rows={[
+                    ['Modal open · onOpenChange', 'boolean · (open) => void', '', 'Controlled use. Or use a ModalTrigger.'],
+                    ['title', 'ReactNode', 'required', 'Announced when the modal opens.'],
+                    ['description', 'ReactNode', '', 'Line under the title, also announced.'],
+                    ['size', "'sm' | 'md' | 'lg'", "'md'", '384 / 512 / 704px wide; full width minus 16px on phones.'],
+                    ['lang · closeLabel', 'string', "'Close'", 'The modal renders under <body>: pass lang="bn" and a Bangla close label for Bangla screens.'],
+                  ]}
+                />
+              </div>
+              <p className="mt-3 text-sm text-fg-muted">Focus moves into the modal and back to the trigger on close; Esc and the overlay close it; the page behind can't scroll.</p>
+            </div>
+
+            <div>
+              <h3 className="mb-4 text-xl font-medium">Toast</h3>
+              <div className="flex flex-wrap gap-3">
+                <Button variant="secondary" onClick={() => toast({ title: 'Changes saved' })}>Default</Button>
+                <Button variant="secondary" onClick={() => toast({ title: 'Invoice sent', description: 'The client will get it by email.', variant: 'success' })}>
+                  Success
+                </Button>
+                <Button
+                  variant="secondary"
+                  onClick={() =>
+                    toast({
+                      title: 'Upload failed',
+                      description: 'The file is larger than 10 MB.',
+                      variant: 'danger',
+                      action: { label: 'Try again', altText: 'Upload the file again', onClick: () => toast({ title: 'Retrying…' }) },
+                    })
+                  }
+                >
+                  Danger + action
+                </Button>
+                <Button lang="bn" variant="secondary" onClick={() => toast({ title: 'সংরক্ষণ হয়েছে', description: 'আপনার পরিবর্তনগুলো সেভ করা হয়েছে।', variant: 'success' })}>
+                  বাংলা টোস্ট
+                </Button>
+              </div>
+              <CodeBlock
+                className="mt-6"
+                code={`import { Toaster, toast } from '@yolo-ds/react';
+
+// once, near the app root (lang="bn" for a Bangla app)
+<Toaster />
+
+// anywhere — even outside React components
+toast({ title: 'Invoice sent', description: 'The client will get it by email.', variant: 'success' });
+toast({
+  title: 'Upload failed',
+  variant: 'danger',
+  action: { label: 'Try again', altText: 'Upload the file again', onClick: retry },
+});`}
+              />
+              <div className="mt-4">
+                <PropsTable
+                  rows={[
+                    ['title · description', 'ReactNode', '', 'Keep the title to a few words.'],
+                    ['variant', "'default' | 'success' | 'danger'", "'default'", 'Colors the dot. Danger is announced immediately and stays 8s.'],
+                    ['action', '{ label, altText, onClick }', '', 'One action at most. altText explains it to screen readers.'],
+                    ['duration', 'number (ms)', '5000', 'Hovering or focusing a toast pauses the timer.'],
+                    ['toast.dismiss(id)', '(id: string) => void', '', 'Close early. toast() returns the id.'],
+                  ]}
+                />
+              </div>
+              <p className="mt-3 text-sm text-fg-muted">At most three toasts at once, bottom-right (full width on phones). Swipe right to dismiss; F8 jumps to them from the keyboard.</p>
+            </div>
           </div>
         </Section>
 
@@ -417,6 +643,8 @@ export function App() {
           </div>
         </Section>
       </main>
+
+      <Toaster lang={lang} closeLabel={lang === 'bn' ? 'বন্ধ করুন' : 'Close'} label={lang === 'bn' ? 'বিজ্ঞপ্তি' : 'Notification'} />
 
       <footer className="border-t border-line py-10">
         <div className="mx-auto flex max-w-6xl flex-wrap justify-between gap-4 px-6 text-sm text-fg-muted">

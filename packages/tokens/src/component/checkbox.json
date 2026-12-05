@@ -1,0 +1,12 @@
+{
+  "checkbox": {
+    "size": { "$type": "dimension", "$value": "{space.5}", "$description": "20px box; the label makes the whole row clickable." },
+    "radius": { "$type": "dimension", "$value": "{radius.sm}" },
+    "bg": { "$type": "color", "$value": "{color.surface}" },
+    "border": { "$type": "color", "$value": "{color.line-strong}" },
+    "border-hover": { "$type": "color", "$value": "{color.fg-muted}" },
+    "bg-checked": { "$type": "color", "$value": "{color.accent}" },
+    "fg-checked": { "$type": "color", "$value": "{color.on-accent}" },
+    "border-error": { "$type": "color", "$value": "{color.danger-text}" }
+  }
+}

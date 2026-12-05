@@ -1,0 +1,13 @@
+{
+  "select": {
+    "$description": "The trigger reuses input.* tokens so a Select and an Input look identical in a form.",
+    "content-bg": { "$type": "color", "$value": "{color.surface-raised}" },
+    "content-border": { "$type": "color", "$value": "{color.line}" },
+    "content-radius": { "$type": "dimension", "$value": "{radius.lg}" },
+    "content-shadow": { "$type": "shadow", "$value": "{elevation.3}" },
+    "item-radius": { "$type": "dimension", "$value": "{radius.md}" },
+    "item-height": { "$type": "dimension", "$value": "{size.control.sm}" },
+    "item-bg-highlight": { "$type": "color", "$value": "{color.accent-soft}" },
+    "item-check": { "$type": "color", "$value": "{color.accent-text}" }
+  }
+}

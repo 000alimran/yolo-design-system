@@ -88,6 +88,10 @@
     "info-text": {
       "$value": "{color.blue.700}",
       "$description": "Info messages on canvas."
+    },
+    "overlay": {
+      "$value": "{color.alpha.ink-40}",
+      "$description": "Scrim behind modals and drawers."
     }
   },
   "elevation": {

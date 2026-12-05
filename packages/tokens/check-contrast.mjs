@@ -30,7 +30,12 @@ const PAIRS = [
   ['success-text', 'canvas', 4.5],
   ['warning-text', 'canvas', 4.5],
   ['info-text', 'canvas', 4.5],
+  ['fg', 'accent-soft', 4.5, 'highlighted select item'],
+  ['accent-text', 'surface-raised', 4.5, 'select check mark, links in modals'],
+  ['danger-text', 'surface-raised', 4.5, 'toast / modal errors'],
+  ['success-text', 'surface-raised', 3, 'toast status dot (non-text)'],
   ['ring', 'canvas', 3, 'focus ring (non-text, 3:1)'],
+  ['ring', 'surface-raised', 3, 'focus ring inside modals'],
 ];
 
 const hex = (h) => {
