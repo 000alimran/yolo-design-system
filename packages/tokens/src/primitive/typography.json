@@ -1,0 +1,46 @@
+{
+  "font": {
+    "family": {
+      "$type": "fontFamily",
+      "sans":  { "$value": ["Geist", "Noto Sans Bengali", "Hind Siliguri", "system-ui", "sans-serif"], "$description": "UI and body. Latin glyphs come from Geist, Bangla glyphs fall through to Noto Sans Bengali." },
+      "serif": { "$value": ["Instrument Serif", "Tiro Bangla", "Georgia", "serif"], "$description": "The YOLO serif-italic accent for 1–3 key words in a headline." },
+      "mono":  { "$value": ["Geist Mono", "ui-monospace", "SFMono-Regular", "monospace"] }
+    },
+    "weight": {
+      "$type": "fontWeight",
+      "regular":  { "$value": 400 },
+      "medium":   { "$value": 500 },
+      "semibold": { "$value": 600 }
+    },
+    "size": {
+      "$type": "dimension",
+      "xs":  { "$value": "0.75rem" },
+      "sm":  { "$value": "0.875rem" },
+      "base":{ "$value": "1rem" },
+      "lg":  { "$value": "1.125rem" },
+      "xl":  { "$value": "1.25rem" },
+      "2xl": { "$value": "1.5rem" },
+      "3xl": { "$value": "1.875rem" },
+      "4xl": { "$value": "2.25rem" },
+      "5xl": { "$value": "3rem" },
+      "6xl": { "$value": "3.75rem" },
+      "7xl": { "$value": "4.5rem" }
+    },
+    "line-height": {
+      "$type": "number",
+      "none":   { "$value": 1 },
+      "tight":  { "$value": 1.1 },
+      "snug":   { "$value": 1.3 },
+      "normal": { "$value": 1.5 },
+      "bangla-heading": { "$value": 1.35, "$description": "Bangla headings need room for matra and যুক্তাক্ষর — never below 1.3." },
+      "bangla": { "$value": 1.75, "$description": "Bangla body text. Conjuncts and vowel signs above/below the line need ~1.7–1.8." }
+    },
+    "letter-spacing": {
+      "$type": "dimension",
+      "tighter": { "$value": "-0.05em", "$description": "Latin display only. Never on Bangla — negative tracking breaks conjuncts." },
+      "tight":   { "$value": "-0.02em" },
+      "normal":  { "$value": "0em" },
+      "eyebrow": { "$value": "0.18em", "$description": "Uppercase eyebrow chips (Latin only)." }
+    }
+  }
+}

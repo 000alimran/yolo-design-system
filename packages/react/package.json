@@ -1,0 +1,24 @@
+{
+  "name": "@yolo-ds/react",
+  "version": "0.1.0",
+  "description": "React components for the YOLO Design System (Tailwind v4 + YOLO tokens).",
+  "license": "MIT",
+  "type": "module",
+  "repository": { "type": "git", "url": "git+https://github.com/000alimran/yolo-design-system.git", "directory": "packages/react" },
+  "homepage": "https://ds.theyolostudio.com",
+  "exports": { ".": "./src/index.ts" },
+  "files": ["src"],
+  "scripts": { "typecheck": "tsc --noEmit" },
+  "peerDependencies": { "react": ">=18", "react-dom": ">=18" },
+  "dependencies": {
+    "@yolo-ds/tokens": "workspace:*",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^3.3.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  }
+}

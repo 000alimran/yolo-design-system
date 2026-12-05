@@ -1,0 +1,13 @@
+@import 'tailwindcss';
+@import '@yolo-ds/tokens/css';
+@import '@yolo-ds/tokens/tailwind.css';
+@import '@yolo-ds/tokens/base.css';
+
+/* Scan the component package so its classes are generated. */
+@source '../../../packages/react/src';
+
+.aurora {
+  background:
+    radial-gradient(40rem 22rem at 15% 0%, color-mix(in oklab, var(--yolo-color-plum-600) 38%, transparent), transparent 70%),
+    radial-gradient(30rem 20rem at 85% 10%, color-mix(in oklab, var(--yolo-color-violet-500) 26%, transparent), transparent 70%);
+}

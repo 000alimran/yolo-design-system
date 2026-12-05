@@ -1,0 +1,20 @@
+{
+  "name": "yolo-design-system",
+  "private": true,
+  "description": "Open-source, Bangla-first & themeable design system by The YOLO Studio.",
+  "license": "MIT",
+  "packageManager": "pnpm@10.28.0",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "pnpm --filter @yolo-ds/tokens build && pnpm --filter docs build",
+    "build:tokens": "pnpm --filter @yolo-ds/tokens build",
+    "dev": "pnpm --filter @yolo-ds/tokens build && pnpm --filter docs dev",
+    "typecheck": "pnpm -r typecheck",
+    "changeset": "changeset",
+    "version-packages": "changeset version"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^2.29.0",
+    "typescript": "~5.9.3"
+  }
+}

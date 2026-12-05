@@ -1,0 +1,93 @@
+{
+  "color": {
+    "$type": "color",
+    "canvas": {
+      "$value": "{color.white}",
+      "$description": "Page background."
+    },
+    "surface": {
+      "$value": "{color.neutral.50}",
+      "$description": "Cards, panels, inputs sitting on canvas."
+    },
+    "surface-raised": {
+      "$value": "{color.white}",
+      "$description": "Popovers, menus, modals."
+    },
+    "fg": {
+      "$value": "{color.neutral.950}",
+      "$description": "Primary text and headlines."
+    },
+    "fg-muted": {
+      "$value": "{color.neutral.600}",
+      "$description": "Secondary text, hints, captions."
+    },
+    "line": {
+      "$value": "{color.alpha.ink-12}",
+      "$description": "Hairlines, dividers, default borders."
+    },
+    "line-strong": {
+      "$value": "{color.alpha.ink-24}",
+      "$description": "Input borders, hover borders."
+    },
+    "primary": {
+      "$value": "{color.neutral.950}",
+      "$description": "Primary pill button — ink on ground, the YOLO signature."
+    },
+    "primary-hover": {
+      "$value": "{color.neutral.700}",
+      "$description": "Primary button hover."
+    },
+    "on-primary": {
+      "$value": "{color.white}",
+      "$description": "Text on primary."
+    },
+    "accent": {
+      "$value": "{color.plum.600}",
+      "$description": "Brand plum. Accent buttons, active states. White text passes 4.5:1."
+    },
+    "accent-hover": {
+      "$value": "{color.plum.700}",
+      "$description": "Accent hover."
+    },
+    "on-accent": {
+      "$value": "{color.white}",
+      "$description": "Text on accent."
+    },
+    "accent-text": {
+      "$value": "{color.plum.700}",
+      "$description": "Links and highlighted words on canvas."
+    },
+    "accent-soft": {
+      "$value": "{color.plum.100}",
+      "$description": "Tinted backgrounds: selected rows, soft badges."
+    },
+    "ring": {
+      "$value": "{color.plum.600}",
+      "$description": "Focus ring. Always visible on keyboard focus."
+    },
+    "danger": {
+      "$value": "{color.red.600}",
+      "$description": "Destructive buttons. White text passes."
+    },
+    "danger-hover": {
+      "$value": "{color.red.700}",
+      "$description": "Destructive hover."
+    },
+    "danger-text": {
+      "$value": "{color.red.700}",
+      "$description": "Error messages on canvas."
+    },
+    "success-text": {
+      "$value": "{color.green.700}",
+      "$description": "Success messages on canvas."
+    },
+    "warning-text": {
+      "$value": "{color.amber.700}",
+      "$description": "Warnings on canvas."
+    },
+    "info-text": {
+      "$value": "{color.blue.700}",
+      "$description": "Info messages on canvas."
+    }
+  }
+}

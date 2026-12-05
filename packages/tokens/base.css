@@ -1,0 +1,42 @@
+/*
+ * YOLO Design System — base layer. Import once, after tokens.css.
+ * Bangla-first defaults: correct line-height for বাংলা and no negative tracking on Bangla text.
+ */
+html {
+  color-scheme: light;
+  background: var(--yolo-color-canvas);
+  color: var(--yolo-color-fg);
+  font-family: var(--yolo-font-family-sans);
+  line-height: var(--yolo-font-line-height-normal);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+[data-theme="dark"] { color-scheme: dark; }
+
+/* বাংলা: taller lines for matra and যুক্তাক্ষর; tracking reset because negative letter-spacing breaks conjuncts. */
+:lang(bn) {
+  line-height: var(--yolo-font-line-height-bangla);
+  letter-spacing: var(--yolo-font-letter-spacing-normal) !important;
+}
+:lang(bn) :is(h1, h2, h3, h4, h5, h6) {
+  line-height: var(--yolo-font-line-height-bangla-heading);
+}
+
+/* The YOLO accent: wrap 1–3 key words of a headline in <em class="yolo-accent">. */
+.yolo-accent {
+  font-family: var(--yolo-font-family-serif);
+  font-style: italic;
+  font-weight: var(--yolo-font-weight-regular);
+  letter-spacing: -0.02em;
+  color: var(--yolo-color-accent-text);
+}
+:lang(bn) .yolo-accent { font-style: normal; }
+
+:focus-visible {
+  outline: 2px solid var(--yolo-color-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

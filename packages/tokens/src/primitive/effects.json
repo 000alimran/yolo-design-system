@@ -1,0 +1,20 @@
+{
+  "shadow": {
+    "$type": "shadow",
+    "sm": { "$value": { "color": "#0503070f", "offsetX": "0px", "offsetY": "1px", "blur": "2px", "spread": "0px" } },
+    "md": { "$value": { "color": "#0503071a", "offsetX": "0px", "offsetY": "8px", "blur": "24px", "spread": "-6px" } },
+    "lg": { "$value": { "color": "#05030729", "offsetX": "0px", "offsetY": "24px", "blur": "56px", "spread": "-12px" } },
+    "glow": { "$value": { "color": "#b04aa859", "offsetX": "0px", "offsetY": "0px", "blur": "80px", "spread": "0px" }, "$description": "Plum aurora glow for hero moments. Use sparingly." }
+  },
+  "duration": {
+    "$type": "duration",
+    "fast": { "$value": "120ms" },
+    "base": { "$value": "200ms" },
+    "slow": { "$value": "320ms" }
+  },
+  "easing": {
+    "$type": "cubicBezier",
+    "standard": { "$value": [0.2, 0, 0, 1] },
+    "out":      { "$value": [0.16, 1, 0.3, 1] }
+  }
+}
