@@ -8,7 +8,7 @@ Thanks for helping! This project is maintained by The YOLO Studio and is communi
 # Node 20+ and pnpm 10+
 pnpm install
 pnpm dev        # builds tokens, then runs the docs site at http://localhost:5173
-pnpm build      # builds tokens + docs (what Vercel runs)
+pnpm build      # builds tokens + docs (what Hostinger runs on every push to main)
 pnpm typecheck
 ```
 
