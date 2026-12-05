@@ -11,6 +11,7 @@ A foundations fix-up after the first review. Not yet published to npm.
 - **Control heights** `size.control.sm/md/lg` (36 / 44 / 52px), shared by Button and Input so they line up in a row.
 - **Elevation** `elevation-1/2/3` per theme: shadows in light, a top highlight plus a deeper shadow in dark (plain shadows were invisible on the dark ground).
 - **Automated contrast check** (`check-contrast.mjs`): 20 text/background pairs, both themes, run on every build and in CI. A failing pair fails the build.
+- Docs: `.htaccess` so a new deploy shows at once (no-cache HTML, long-cached hashed assets) and HTTP redirects to HTTPS.
 - Docs: copyable code examples and props tables for every component, a Theming section with a live client-theme example, a mobile nav, the real YOLO mark, favicon and a social share image.
 
 ### Changed
