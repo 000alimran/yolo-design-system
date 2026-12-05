@@ -20,7 +20,7 @@ packages/tokens/src/semantic/    light.json + dark.json — meaning, mapped to p
 packages/tokens/build.mjs        Style Dictionary → dist/css/tokens.css, dist/css/tailwind.css, dist/json
 packages/tokens/base.css         Bangla-first base layer (hand-written)
 packages/react/src/              React components (Tailwind v4 classes using semantic tokens)
-apps/docs/                       ds.theyolostudio.com
+apps/docs/                       yds.theyolostudio.com
 ```
 
 ## Rules

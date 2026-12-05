@@ -5,7 +5,7 @@
   "license": "MIT",
   "type": "module",
   "repository": { "type": "git", "url": "git+https://github.com/000alimran/yolo-design-system.git", "directory": "packages/tokens" },
-  "homepage": "https://ds.theyolostudio.com",
+  "homepage": "https://yds.theyolostudio.com",
   "files": ["dist", "src", "base.css"],
   "exports": {
     "./css": "./dist/css/tokens.css",

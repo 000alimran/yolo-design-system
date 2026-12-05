@@ -7,4 +7,4 @@
 - Bangla: test with `lang="bn"`; no negative tracking, no forced uppercase, line-height from `leading-bangla*`.
 - Text contrast ≥ 4.5:1 in both themes. Visible focus rings.
 - User-facing changes: add a changeset (`pnpm changeset`) and a line in `CHANGELOG.md`; update `ROADMAP.md` status.
-- Verify with `pnpm build && pnpm typecheck` before committing. Docs deploy from `apps/docs/dist` (see `vercel.json`).
+- Verify with `pnpm build && pnpm typecheck` before committing. Docs deploy from `apps/docs/dist` (see `vercel.json`) to https://yds.theyolostudio.com.

@@ -15,4 +15,5 @@ The first foundation release. Not yet published to npm.
 - `base.css` with Bangla-first defaults, the `.yolo-accent` serif-italic class and visible focus rings.
 - **Components** (`@yolo-ds/react`): `Button` (primary, accent, secondary, ghost, danger; sm/md/lg/icon; loading), `Input` (label, hint, error), `Card` family and `Eyebrow`.
 - **Docs site** (`apps/docs`) with bilingual UI, theme toggle, color, type, layout and component pages, and this changelog.
+- Docs domain: `yds.theyolostudio.com`.
 - Project files: MIT license, contributing guide, code of conduct, roadmap, CI build and Vercel config.

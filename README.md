@@ -5,7 +5,7 @@
 **Open-source, Bangla-first & themeable design system by [The YOLO Studio](https://theyolostudio.com).**
 Design tokens, React + Tailwind components and guidelines for products that speak বাংলা and English.
 
-[Docs → ds.theyolostudio.com](https://ds.theyolostudio.com) · [Changelog](./CHANGELOG.md) · [Roadmap](./ROADMAP.md) · [Contributing](./CONTRIBUTING.md)
+[Docs → yds.theyolostudio.com](https://yds.theyolostudio.com) · [Changelog](./CHANGELOG.md) · [Roadmap](./ROADMAP.md) · [Contributing](./CONTRIBUTING.md)
 
 ![status](https://img.shields.io/badge/status-v0.1%20·%20work%20in%20progress-b04aa8) ![license](https://img.shields.io/badge/license-MIT-050307)
 
